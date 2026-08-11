@@ -1,0 +1,1 @@
+print("power transmission is started")
